@@ -1,6 +1,6 @@
 ---
 # defaults file for hugo
-hugo_ver: 0.172.4
+hugo_ver: 0.173.1
 
 hugo_arch_map:
   armv6l: arm
@@ -2167,3 +2167,35 @@ hugo_checksums:
     linux-arm: sha256:24ea2078eec7743ef3cf6cd4c530973c041845f898415977dfe31c7ab8847011
     # https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_0.172.4_linux-arm64.tar.gz
     linux-arm64: sha256:71d0878bd8bc87d4e7ea287286cba5d2d12bb54a81f58a630323fe425eb8c0a6
+  # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_checksums.txt
+  '0.173.0':
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_windows-amd64.zip
+    windows-amd64: sha256:4c5d4d2a1d86af4ab9a7797e975e9ef91e321108c75f2df3cba9d616065c5040
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_freebsd-amd64.tar.gz
+    freebsd-amd64: sha256:6da0efc05cd06ccbcf015c79aa0bf265e967b33627b3cb27ebde06b03338e9af
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_openbsd-amd64.tar.gz
+    openbsd-amd64: sha256:190395d2223ccfae94975e832ffec41c0e626cd138a910b0beca959ad571ee3b
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_netbsd-amd64.tar.gz
+    netbsd-amd64: sha256:1e55f9646f87fb9f4b3aa598d1f90eea618dd3ce8b2b6cf97785fbe0aeaa6eb5
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_linux-amd64.tar.gz
+    linux-amd64: sha256:9fbb26f0856f77526827852818a34afd336b7739cbb48a9780177741dd596f22
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_linux-arm.tar.gz
+    linux-arm: sha256:8a289f5a7c9a116de27e85eff44c46ee94fdba769aa90ba0c781fc9c8366916b
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.0/hugo_0.173.0_linux-arm64.tar.gz
+    linux-arm64: sha256:c5359c4ede403213267ed8c833ef428c4d91c799be3d42aeea9a0953c27636a5
+  # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_checksums.txt
+  '0.173.1':
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_windows-amd64.zip
+    windows-amd64: sha256:27186436f9db67605bb156ff4de040152adc33baf2e524ba444e3f2933019121
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_freebsd-amd64.tar.gz
+    freebsd-amd64: sha256:232f0eb391739854274fbbfd45707fbead0acc0651cbae467376c4ede7a1ed02
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_openbsd-amd64.tar.gz
+    openbsd-amd64: sha256:43187185871bfef46021543d40e68448bd11bb7432723e9cbb9eda025d1530f1
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_netbsd-amd64.tar.gz
+    netbsd-amd64: sha256:33fb6c285e240a6ab385519d2360384100c0489727efd48c1a028eb0d416b2a4
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_linux-amd64.tar.gz
+    linux-amd64: sha256:0cc7262712d5e0da6a391c2d50d5aad54c49a7a42cb5e26c34a0ff7621eb3ab7
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_linux-arm.tar.gz
+    linux-arm: sha256:b5547d74552908630cc216b7054834da0e73904ddc572f52d9600e209495c977
+    # https://github.com/gohugoio/hugo/releases/download/v0.173.1/hugo_0.173.1_linux-arm64.tar.gz
+    linux-arm64: sha256:30b7e9a83042e2696227d90fffd86068b51eab69f3de10c77eaae4556f554e5b
