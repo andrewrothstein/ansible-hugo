@@ -61,6 +61,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" linux arm64 tar.gz
 }
 
-for v in "${@:-0.173.1}"; do
+for v in "${@:-0.173.2}"; do
     dl_ver "$v"
 done
